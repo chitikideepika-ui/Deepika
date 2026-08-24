@@ -1,2 +1,2 @@
 # Deepika
-Adaptability to change
+computer student exploring python,data science, machine learning/ Data science enthusiast
